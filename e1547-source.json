@@ -1,0 +1,50 @@
+{
+  "name": "e1547",
+  "identifier": "net.clynamic.e1547.source",
+  "subtitle": "A sophisticated e621 browser",
+  "description": "Unofficial SideStore source for e1547, built from the official GitHub releases at https://github.com/clynamic/e1547.",
+  "website": "https://github.com/clynamic/e1547",
+  "iconURL": "https://raw.githubusercontent.com/clynamic/e1547/master/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+  "tintColor": "#00549E",
+  "featuredApps": [
+    "net.clynamic.e1547"
+  ],
+  "apps": [
+    {
+      "name": "e1547",
+      "bundleIdentifier": "net.clynamic.e1547",
+      "developerName": "clynamic",
+      "subtitle": "A sophisticated e621 browser",
+      "localizedDescription": "e1547 is a sophisticated, open-source browser for e621 and e926.\n\nBrowse and search posts, pools and comments, manage favorites and follows, and keep a local history, all in a native-feeling app.\n\nSource code: https://github.com/clynamic/e1547",
+      "iconURL": "https://raw.githubusercontent.com/clynamic/e1547/master/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "#00549E",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "21.2.1",
+          "buildVersion": "109",
+          "date": "2026-11-24T21:01:09Z",
+          "localizedDescription": "Fixed\n- Old e6 API compatibility",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.2.1%2B109/e1547.ipa",
+          "size": 20368170,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "21.2.0",
+          "buildVersion": "108",
+          "date": "2026-11-19T17:27:42Z",
+          "localizedDescription": "Added\n- Swipe to close setting\n- Metatag suggestions\n- Recommended posts\n- Dtext post thumbnails\n- Comment avatars",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.2.0%2B108/e1547.ipa",
+          "size": 20360419,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
