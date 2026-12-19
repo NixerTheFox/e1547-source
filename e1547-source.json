@@ -22,6 +22,24 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.2.3",
+          "buildVersion": "111",
+          "date": "2026-12-13T10:11:21Z",
+          "localizedDescription": "Fixed\n- Saving to photos on iOS\n- Video player crashes",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.2.3%2B111/e1547.ipa",
+          "size": 20379673,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "21.2.2",
+          "buildVersion": "110",
+          "date": "2026-12-08T21:21:01Z",
+          "localizedDescription": "Fixed\n- Infinite loops on garbage follow tags",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.2.2%2B110/e1547.ipa",
+          "size": 20369235,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "21.2.1",
           "buildVersion": "109",
           "date": "2026-11-24T21:01:09Z",
@@ -38,12 +56,71 @@
           "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.2.0%2B108/e1547.ipa",
           "size": 20360419,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "21.1.2",
+          "buildVersion": "106",
+          "date": "2026-11-18T18:56:24Z",
+          "localizedDescription": "Fixed\n- e6 API",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.1.2%2B106/e1547.ipa",
+          "size": 20028390,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "21.1.1",
+          "buildVersion": "105",
+          "date": "2026-10-21T17:54:06Z",
+          "localizedDescription": "Fixed\n- Image pinch zoom",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.1.1%2B105/e1547.ipa",
+          "size": 20027960,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "21.1.0",
+          "buildVersion": "104",
+          "date": "2026-10-20T22:00:48Z",
+          "localizedDescription": "Added\n- Swipe to close image\n- Preferred hand setting\n\nFixed\n- Video player crashes\n- Database export on iOS\n- Blacklist not applying",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.1.0%2B104/e1547.ipa",
+          "size": 20042413,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "21.0.1",
+          "buildVersion": "103",
+          "date": "2026-09-02T08:17:44Z",
+          "localizedDescription": "Fixed\n- Videos playing on after swiping away from them\n- Follows staying unread after visiting them\n- System bars showing and hiding",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.0.1%2B103/e1547.ipa",
+          "size": 20048530,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "21.0.0",
+          "buildVersion": "102",
+          "date": "2026-08-31T22:34:11Z",
+          "localizedDescription": "Added\n- Previews for parent, child and pool posts\n- Posting and reporting forum replies\n- Windows and Linux releases\n- Links to headings in wiki and forum pages\n\nFixed\n- Clearing history\n- Missing bookmark and follow thumbnails\n- Rewinding a video jumping to its end\n- Wide tables overflowing wiki and forum pages\n- Blacklist differing from the site\n- Reporting posts",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.0.0%2B102/e1547.ipa",
+          "size": 20043957,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "20.5.0",
+          "buildVersion": "101",
+          "date": "2026-07-06T16:36:54Z",
+          "localizedDescription": "Added\n- Onboarding flow\n- Task cancel and clear\n- Displaying cropped avatars\n\nChanged\n- Faster parallel task downloads\n\nFixed\n- Cloudflare challenge resolution\n- Post detail performance",
+          "downloadURL": "https://github.com/clynamic/e1547/releases/download/20.5.0%2B101/e1547.ipa",
+          "size": 19905718,
+          "minOSVersion": "14.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
+      },
+      "version": "21.2.3",
+      "versionDate": "2026-12-13T10:11:21Z",
+      "versionDescription": "Fixed\n- Saving to photos on iOS\n- Video player crashes",
+      "downloadURL": "https://github.com/clynamic/e1547/releases/download/21.2.3%2B111/e1547.ipa",
+      "size": 20379673
     }
   ],
   "news": []
